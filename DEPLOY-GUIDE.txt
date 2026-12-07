@@ -1,0 +1,20 @@
+VORTEX 8K — Complete Ready-to-Deploy & Windows Setup.exe Package
+================================================================
+
+1) Build Windows Setup.exe automatically on GitHub (Recommended):
+   a) Extract this ZIP and upload all files (including .github/) to a GitHub repository.
+   b) Open the "Actions" tab in GitHub -> select "Build Windows Setup.exe (VORTEX 8K)" -> click "Run workflow".
+   c) Download "VORTEX-8K-Windows-Setup-EXE" from Artifacts when finished (contains Setup.exe & Portable.exe).
+
+2) Local / VPS (Node.js 20+ & FFmpeg recommended):
+   npm install
+   npm run build
+   NODE_ENV=production PORT=3000 npx tsx server.ts
+
+3) Docker / Coolify / Railway / Render / Cloud Run:
+   docker build -t vortex-8k .
+   docker run -p 3000:3000 vortex-8k
+
+4) Environment Variables (optional, see .env.example):
+   PORT=3000
+   NODE_ENV=production

@@ -1,0 +1,10 @@
+{
+  "name": "Remix VR TV Streaming",
+  "description": "Professional IPTV Streaming Player supporting Xtream Codes API, M3U playlists, Live TV, VOD Movies, Series, EPG TV Guide, Catch Up, and Multi-Screen viewing.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
